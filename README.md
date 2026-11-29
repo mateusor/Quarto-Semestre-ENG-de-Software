@@ -10,6 +10,7 @@ Estudos, exercícios e anotações da disciplina de Banco de Dados II, com foco 
 📁 [`ESTUDOS DE BANCO DE DADOS II`](./ESTUDOS%20DE%20BANCO%20DE%20DADOS%20II)
 - Coleções JSON de exemplo (catálogo, estoque, insumos, planejamento de impressões)
 - [Estudos para a Prova 1](./ESTUDOS%20DE%20BANCO%20DE%20DADOS%20II/Estudos%20Prova%201): Atlas/Compass/Cluster, dicionário de dados, modelagem, quiz e perguntas
+- [Estudos para a Prova 2](./ESTUDOS%20DE%20BANCO%20DE%20DADOS%20II/Estudos%20Prova%202): índices no MongoDB (simples, composto, regra ESR, único, TTL, `explain`), schema validation (`$jsonSchema`, `collMod`) e modelagem em grafo com Neo4j/Cypher
 
 ### Introdução às Tecnologias para Web
 Materiais e exercícios práticos sobre tecnologias web, utilizando **HTML, CSS, JavaScript e Bootstrap**.
@@ -28,11 +29,12 @@ Exercícios práticos de POO em **Java**, incluindo implementação de classes, 
 - `Prática/Prova1`: exercícios da Prova 1
 - [`Prática/JogoDaVelha`](./PARADIGMA%20E%20PROGRAMAÇÃO%20ORIENTADA%20À%20OBJETOS/Prática/JogoDaVelha): Jogo da Velha contra o computador, feito em dupla com [Gabriel Coutinho](https://github.com/gcoutiinho)
 - `Estudos`: versões revisadas das classes (Data com `Comparable` e `Cloneable`, Horario, Aluno, Forca) e exercícios dos simulados
+- `Estudos/Prova2`: exercícios de estudo para a Prova 2 (Aluguel, GestaoAerea, Inscricao, ListaNomeada, Pedidos, Registro e o simulado da P2 com Fila)
 
 ## 🛠️ Tecnologias
 
 - **Java** — Paradigma e Programação Orientada a Objetos
-- **MongoDB Atlas** — Banco de Dados II
+- **MongoDB Atlas / Neo4j** — Banco de Dados II
 - **HTML / CSS / JavaScript** — Introdução às Tecnologias para Web
 
 ## 📖 Sobre
